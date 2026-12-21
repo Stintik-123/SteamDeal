@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:48:09.416Z",
+  "updated_at": "2026-12-21T13:39:16.386Z",
   "source": "steam_search_specials+featuredcategories+appdetails",
   "regions": [
     "ru",
@@ -526,44 +526,87 @@
       }
     },
     {
-      "appid": 1336490,
-      "name": "Against the Storm",
-      "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
-      "url": "https://store.steampowered.com/app/1336490/",
+      "appid": 582660,
+      "name": "Black Desert",
+      "discount": 91,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/header.jpg",
+      "url": "https://store.steampowered.com/app/582660/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 9900,
-          "original": 99900,
-          "final_formatted": "99 руб.",
-          "original_formatted": "999 руб.",
+          "final": 3500,
+          "original": 35000,
+          "final_formatted": "35 руб.",
+          "original_formatted": "350 руб.",
           "discount": 90
         },
         "us": {
           "currency": "USD",
-          "final": 299,
-          "original": 2999,
-          "final_formatted": "$2.99",
-          "original_formatted": "$29.99",
+          "final": 99,
+          "original": 999,
+          "final_formatted": "$0.99",
+          "original_formatted": "$9.99",
           "discount": 90
         },
         "kz": {
           "currency": "KZT",
-          "final": 59000,
-          "original": 590000,
-          "final_formatted": "590₸",
-          "original_formatted": "5 900₸",
+          "final": 19000,
+          "original": 190000,
+          "final_formatted": "190₸",
+          "original_formatted": "1 900₸",
           "discount": 90
         },
         "ua": {
           "currency": "UAH",
-          "final": 3900,
-          "original": 39900,
-          "final_formatted": "39₴",
-          "original_formatted": "399₴",
+          "final": 1400,
+          "original": 14900,
+          "final_formatted": "14₴",
+          "original_formatted": "149₴",
+          "discount": 91
+        }
+      }
+    },
+    {
+      "appid": 108710,
+      "name": "Alan Wake",
+      "discount": 90,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
+      "url": "https://store.steampowered.com/app/108710/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 5400,
+          "original": 54900,
+          "final_formatted": "54 руб.",
+          "original_formatted": "549 руб.",
+          "discount": 90
+        },
+        "us": {
+          "currency": "USD",
+          "final": 149,
+          "original": 1499,
+          "final_formatted": "$1.49",
+          "original_formatted": "$14.99",
+          "discount": 90
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 41000,
+          "original": 410000,
+          "final_formatted": "410₸",
+          "original_formatted": "4 100₸",
+          "discount": 90
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 2900,
+          "original": 29900,
+          "final_formatted": "29₴",
+          "original_formatted": "299₴",
           "discount": 90
         }
       }
@@ -612,6 +655,92 @@
       }
     },
     {
+      "appid": 997010,
+      "name": "Police Simulator: Patrol Officers",
+      "discount": 90,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/header.jpg",
+      "url": "https://store.steampowered.com/app/997010/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 11000,
+          "original": 110000,
+          "final_formatted": "110 руб.",
+          "original_formatted": "1100 руб.",
+          "discount": 90
+        },
+        "us": {
+          "currency": "USD",
+          "final": 299,
+          "original": 2999,
+          "final_formatted": "$2.99",
+          "original_formatted": "$29.99",
+          "discount": 90
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 76000,
+          "original": 760000,
+          "final_formatted": "760₸",
+          "original_formatted": "7 600₸",
+          "discount": 90
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 5900,
+          "original": 59900,
+          "final_formatted": "59₴",
+          "original_formatted": "599₴",
+          "discount": 90
+        }
+      }
+    },
+    {
+      "appid": 1336490,
+      "name": "Against the Storm",
+      "discount": 90,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1336490/header.jpg",
+      "url": "https://store.steampowered.com/app/1336490/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 9900,
+          "original": 99900,
+          "final_formatted": "99 руб.",
+          "original_formatted": "999 руб.",
+          "discount": 90
+        },
+        "us": {
+          "currency": "USD",
+          "final": 299,
+          "original": 2999,
+          "final_formatted": "$2.99",
+          "original_formatted": "$29.99",
+          "discount": 90
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 59000,
+          "original": 590000,
+          "final_formatted": "590₸",
+          "original_formatted": "5 900₸",
+          "discount": 90
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 3900,
+          "original": 39900,
+          "final_formatted": "39₴",
+          "original_formatted": "399₴",
+          "discount": 90
+        }
+      }
+    },
+    {
       "appid": 1684350,
       "name": "The Thaumaturge",
       "discount": 90,
@@ -650,178 +779,6 @@
           "original": 70000,
           "final_formatted": "70₴",
           "original_formatted": "700₴",
-          "discount": 90
-        }
-      }
-    },
-    {
-      "appid": 392160,
-      "name": "X4: Foundations",
-      "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392160/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392160/header.jpg",
-      "url": "https://store.steampowered.com/app/392160/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 16000,
-          "original": 160000,
-          "final_formatted": "160 руб.",
-          "original_formatted": "1600 руб.",
-          "discount": 90
-        },
-        "us": {
-          "currency": "USD",
-          "final": 499,
-          "original": 4999,
-          "final_formatted": "$4.99",
-          "original_formatted": "$49.99",
-          "discount": 90
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 117000,
-          "original": 1170000,
-          "final_formatted": "1 170₸",
-          "original_formatted": "11 700₸",
-          "discount": 90
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 9200,
-          "original": 92500,
-          "final_formatted": "92₴",
-          "original_formatted": "925₴",
-          "discount": 90
-        }
-      }
-    },
-    {
-      "appid": 108710,
-      "name": "Alan Wake",
-      "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/header.jpg",
-      "url": "https://store.steampowered.com/app/108710/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 5400,
-          "original": 54900,
-          "final_formatted": "54 руб.",
-          "original_formatted": "549 руб.",
-          "discount": 90
-        },
-        "us": {
-          "currency": "USD",
-          "final": 149,
-          "original": 1499,
-          "final_formatted": "$1.49",
-          "original_formatted": "$14.99",
-          "discount": 90
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 41000,
-          "original": 410000,
-          "final_formatted": "410₸",
-          "original_formatted": "4 100₸",
-          "discount": 90
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 2900,
-          "original": 29900,
-          "final_formatted": "29₴",
-          "original_formatted": "299₴",
-          "discount": 90
-        }
-      }
-    },
-    {
-      "appid": 1637320,
-      "name": "Dome Keeper",
-      "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/header.jpg",
-      "url": "https://store.steampowered.com/app/1637320/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 6500,
-          "original": 65000,
-          "final_formatted": "65 руб.",
-          "original_formatted": "650 руб.",
-          "discount": 90
-        },
-        "us": {
-          "currency": "USD",
-          "final": 179,
-          "original": 1799,
-          "final_formatted": "$1.79",
-          "original_formatted": "$17.99",
-          "discount": 90
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 48000,
-          "original": 480000,
-          "final_formatted": "480₸",
-          "original_formatted": "4 800₸",
-          "discount": 90
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 3700,
-          "original": 37500,
-          "final_formatted": "37₴",
-          "original_formatted": "375₴",
-          "discount": 90
-        }
-      }
-    },
-    {
-      "appid": 219990,
-      "name": "Grim Dawn",
-      "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg",
-      "url": "https://store.steampowered.com/app/219990/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 10500,
-          "original": 105000,
-          "final_formatted": "105 руб.",
-          "original_formatted": "1050 руб.",
-          "discount": 90
-        },
-        "us": {
-          "currency": "USD",
-          "final": 249,
-          "original": 2499,
-          "final_formatted": "$2.49",
-          "original_formatted": "$24.99",
-          "discount": 90
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 70400,
-          "original": 704000,
-          "final_formatted": "704₸",
-          "original_formatted": "7 040₸",
-          "discount": 90
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 5300,
-          "original": 53000,
-          "final_formatted": "53₴",
-          "original_formatted": "530₴",
           "discount": 90
         }
       }
@@ -870,88 +827,131 @@
       }
     },
     {
-      "appid": 997010,
-      "name": "Police Simulator: Patrol Officers",
+      "appid": 392160,
+      "name": "X4: Foundations",
       "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/997010/header.jpg",
-      "url": "https://store.steampowered.com/app/997010/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392160/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/392160/header.jpg",
+      "url": "https://store.steampowered.com/app/392160/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 11000,
-          "original": 110000,
-          "final_formatted": "110 руб.",
-          "original_formatted": "1100 руб.",
+          "final": 16000,
+          "original": 160000,
+          "final_formatted": "160 руб.",
+          "original_formatted": "1600 руб.",
           "discount": 90
         },
         "us": {
           "currency": "USD",
-          "final": 299,
-          "original": 2999,
-          "final_formatted": "$2.99",
-          "original_formatted": "$29.99",
+          "final": 499,
+          "original": 4999,
+          "final_formatted": "$4.99",
+          "original_formatted": "$49.99",
           "discount": 90
         },
         "kz": {
           "currency": "KZT",
-          "final": 76000,
-          "original": 760000,
-          "final_formatted": "760₸",
-          "original_formatted": "7 600₸",
+          "final": 117000,
+          "original": 1170000,
+          "final_formatted": "1 170₸",
+          "original_formatted": "11 700₸",
           "discount": 90
         },
         "ua": {
           "currency": "UAH",
-          "final": 5900,
-          "original": 59900,
-          "final_formatted": "59₴",
-          "original_formatted": "599₴",
+          "final": 9200,
+          "original": 92500,
+          "final_formatted": "92₴",
+          "original_formatted": "925₴",
           "discount": 90
         }
       }
     },
     {
-      "appid": 582660,
-      "name": "Black Desert",
-      "discount": 91,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/header.jpg",
-      "url": "https://store.steampowered.com/app/582660/",
+      "appid": 219990,
+      "name": "Grim Dawn",
+      "discount": 90,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg",
+      "url": "https://store.steampowered.com/app/219990/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 3500,
-          "original": 35000,
-          "final_formatted": "35 руб.",
-          "original_formatted": "350 руб.",
+          "final": 10500,
+          "original": 105000,
+          "final_formatted": "105 руб.",
+          "original_formatted": "1050 руб.",
           "discount": 90
         },
         "us": {
           "currency": "USD",
-          "final": 99,
-          "original": 999,
-          "final_formatted": "$0.99",
-          "original_formatted": "$9.99",
+          "final": 249,
+          "original": 2499,
+          "final_formatted": "$2.49",
+          "original_formatted": "$24.99",
           "discount": 90
         },
         "kz": {
           "currency": "KZT",
-          "final": 19000,
-          "original": 190000,
-          "final_formatted": "190₸",
-          "original_formatted": "1 900₸",
+          "final": 70400,
+          "original": 704000,
+          "final_formatted": "704₸",
+          "original_formatted": "7 040₸",
           "discount": 90
         },
         "ua": {
           "currency": "UAH",
-          "final": 1400,
-          "original": 14900,
-          "final_formatted": "14₴",
-          "original_formatted": "149₴",
-          "discount": 91
+          "final": 5300,
+          "original": 53000,
+          "final_formatted": "53₴",
+          "original_formatted": "530₴",
+          "discount": 90
+        }
+      }
+    },
+    {
+      "appid": 1637320,
+      "name": "Dome Keeper",
+      "discount": 90,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637320/header.jpg",
+      "url": "https://store.steampowered.com/app/1637320/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 6500,
+          "original": 65000,
+          "final_formatted": "65 руб.",
+          "original_formatted": "650 руб.",
+          "discount": 90
+        },
+        "us": {
+          "currency": "USD",
+          "final": 179,
+          "original": 1799,
+          "final_formatted": "$1.79",
+          "original_formatted": "$17.99",
+          "discount": 90
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 48000,
+          "original": 480000,
+          "final_formatted": "480₸",
+          "original_formatted": "4 800₸",
+          "discount": 90
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 3700,
+          "original": 37500,
+          "final_formatted": "37₴",
+          "original_formatted": "375₴",
+          "discount": 90
         }
       }
     },
@@ -1042,49 +1042,6 @@
       }
     },
     {
-      "appid": 632470,
-      "name": "Disco Elysium - The Final Cut",
-      "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
-      "url": "https://store.steampowered.com/app/632470/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 15500,
-          "original": 155000,
-          "final_formatted": "155 руб.",
-          "original_formatted": "1550 руб.",
-          "discount": 90
-        },
-        "us": {
-          "currency": "USD",
-          "final": 399,
-          "original": 3999,
-          "final_formatted": "$3.99",
-          "original_formatted": "$39.99",
-          "discount": 90
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 102000,
-          "original": 1020000,
-          "final_formatted": "1 020₸",
-          "original_formatted": "10 200₸",
-          "discount": 90
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 7600,
-          "original": 76500,
-          "final_formatted": "76₴",
-          "original_formatted": "765₴",
-          "discount": 90
-        }
-      }
-    },
-    {
       "appid": 870780,
       "name": "CONTROL Ultimate Edition",
       "discount": 90,
@@ -1128,44 +1085,44 @@
       }
     },
     {
-      "appid": 1449690,
-      "name": "The Walking Dead: The Telltale Definitive Series",
+      "appid": 632470,
+      "name": "Disco Elysium - The Final Cut",
       "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
-      "url": "https://store.steampowered.com/app/1449690/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/header.jpg",
+      "url": "https://store.steampowered.com/app/632470/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 16000,
-          "original": 160000,
-          "final_formatted": "160 руб.",
-          "original_formatted": "1600 руб.",
+          "final": 15500,
+          "original": 155000,
+          "final_formatted": "155 руб.",
+          "original_formatted": "1550 руб.",
           "discount": 90
         },
         "us": {
           "currency": "USD",
-          "final": 499,
-          "original": 4999,
-          "final_formatted": "$4.99",
-          "original_formatted": "$49.99",
+          "final": 399,
+          "original": 3999,
+          "final_formatted": "$3.99",
+          "original_formatted": "$39.99",
           "discount": 90
         },
         "kz": {
           "currency": "KZT",
-          "final": 117000,
-          "original": 1170000,
-          "final_formatted": "1 170₸",
-          "original_formatted": "11 700₸",
+          "final": 102000,
+          "original": 1020000,
+          "final_formatted": "1 020₸",
+          "original_formatted": "10 200₸",
           "discount": 90
         },
         "ua": {
           "currency": "UAH",
-          "final": 9200,
-          "original": 92500,
-          "final_formatted": "92₴",
-          "original_formatted": "925₴",
+          "final": 7600,
+          "original": 76500,
+          "final_formatted": "76₴",
+          "original_formatted": "765₴",
           "discount": 90
         }
       }
@@ -1214,6 +1171,49 @@
       }
     },
     {
+      "appid": 1449690,
+      "name": "The Walking Dead: The Telltale Definitive Series",
+      "discount": 90,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/header.jpg",
+      "url": "https://store.steampowered.com/app/1449690/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 16000,
+          "original": 160000,
+          "final_formatted": "160 руб.",
+          "original_formatted": "1600 руб.",
+          "discount": 90
+        },
+        "us": {
+          "currency": "USD",
+          "final": 499,
+          "original": 4999,
+          "final_formatted": "$4.99",
+          "original_formatted": "$49.99",
+          "discount": 90
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 117000,
+          "original": 1170000,
+          "final_formatted": "1 170₸",
+          "original_formatted": "11 700₸",
+          "discount": 90
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 9200,
+          "original": 92500,
+          "final_formatted": "92₴",
+          "original_formatted": "925₴",
+          "discount": 90
+        }
+      }
+    },
+    {
       "appid": 1054490,
       "name": "Wingspan",
       "discount": 90,
@@ -1252,49 +1252,6 @@
           "original": 39900,
           "final_formatted": "39₴",
           "original_formatted": "399₴",
-          "discount": 90
-        }
-      }
-    },
-    {
-      "appid": 613100,
-      "name": "House Flipper",
-      "discount": 90,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header.jpg",
-      "url": "https://store.steampowered.com/app/613100/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 8800,
-          "original": 88000,
-          "final_formatted": "88 руб.",
-          "original_formatted": "880 руб.",
-          "discount": 90
-        },
-        "us": {
-          "currency": "USD",
-          "final": 249,
-          "original": 2499,
-          "final_formatted": "$2.49",
-          "original_formatted": "$24.99",
-          "discount": 90
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 64000,
-          "original": 640000,
-          "final_formatted": "640₸",
-          "original_formatted": "6 400₸",
-          "discount": 90
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 5100,
-          "original": 51500,
-          "final_formatted": "51₴",
-          "original_formatted": "515₴",
           "discount": 90
         }
       }
@@ -1382,6 +1339,49 @@
           "final_formatted": "16₴",
           "original_formatted": "169₴",
           "discount": 91
+        }
+      }
+    },
+    {
+      "appid": 613100,
+      "name": "House Flipper",
+      "discount": 90,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header.jpg",
+      "url": "https://store.steampowered.com/app/613100/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 8800,
+          "original": 88000,
+          "final_formatted": "88 руб.",
+          "original_formatted": "880 руб.",
+          "discount": 90
+        },
+        "us": {
+          "currency": "USD",
+          "final": 249,
+          "original": 2499,
+          "final_formatted": "$2.49",
+          "original_formatted": "$24.99",
+          "discount": 90
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 64000,
+          "original": 640000,
+          "final_formatted": "640₸",
+          "original_formatted": "6 400₸",
+          "discount": 90
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 5100,
+          "original": 51500,
+          "final_formatted": "51₴",
+          "original_formatted": "515₴",
+          "discount": 90
         }
       }
     },
@@ -1945,49 +1945,6 @@
       }
     },
     {
-      "appid": 675010,
-      "name": "MudRunner",
-      "discount": 80,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/675010/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/675010/header.jpg",
-      "url": "https://store.steampowered.com/app/675010/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 23900,
-          "original": 119900,
-          "final_formatted": "239 руб.",
-          "original_formatted": "1199 руб.",
-          "discount": 80
-        },
-        "us": {
-          "currency": "USD",
-          "final": 399,
-          "original": 1999,
-          "final_formatted": "$3.99",
-          "original_formatted": "$19.99",
-          "discount": 80
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 129800,
-          "original": 649000,
-          "final_formatted": "1 298₸",
-          "original_formatted": "6 490₸",
-          "discount": 80
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 9300,
-          "original": 46900,
-          "final_formatted": "93₴",
-          "original_formatted": "469₴",
-          "discount": 80
-        }
-      }
-    },
-    {
       "appid": 617290,
       "name": "Remnant: From the Ashes",
       "discount": 80,
@@ -2031,6 +1988,49 @@
       }
     },
     {
+      "appid": 675010,
+      "name": "MudRunner",
+      "discount": 80,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/675010/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/675010/header.jpg",
+      "url": "https://store.steampowered.com/app/675010/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 23900,
+          "original": 119900,
+          "final_formatted": "239 руб.",
+          "original_formatted": "1199 руб.",
+          "discount": 80
+        },
+        "us": {
+          "currency": "USD",
+          "final": 399,
+          "original": 1999,
+          "final_formatted": "$3.99",
+          "original_formatted": "$19.99",
+          "discount": 80
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 129800,
+          "original": 649000,
+          "final_formatted": "1 298₸",
+          "original_formatted": "6 490₸",
+          "discount": 80
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 9300,
+          "original": 46900,
+          "final_formatted": "93₴",
+          "original_formatted": "469₴",
+          "discount": 80
+        }
+      }
+    },
+    {
       "appid": 400,
       "name": "Portal",
       "discount": 80,
@@ -2069,49 +2069,6 @@
           "original": 24000,
           "final_formatted": "48₴",
           "original_formatted": "240₴",
-          "discount": 80
-        }
-      }
-    },
-    {
-      "appid": 1184370,
-      "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
-      "discount": 80,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/header.jpg",
-      "url": "https://store.steampowered.com/app/1184370/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 11900,
-          "original": 59900,
-          "final_formatted": "119 руб.",
-          "original_formatted": "599 руб.",
-          "discount": 80
-        },
-        "us": {
-          "currency": "USD",
-          "final": 399,
-          "original": 1999,
-          "final_formatted": "$3.99",
-          "original_formatted": "$19.99",
-          "discount": 80
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 79900,
-          "original": 399900,
-          "final_formatted": "799₸",
-          "original_formatted": "3 999₸",
-          "discount": 80
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 5900,
-          "original": 29900,
-          "final_formatted": "59₴",
-          "original_formatted": "299₴",
           "discount": 80
         }
       }
@@ -2203,49 +2160,6 @@
       }
     },
     {
-      "appid": 240,
-      "name": "Counter-Strike: Source",
-      "discount": 80,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/header.jpg",
-      "url": "https://store.steampowered.com/app/240/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 8900,
-          "original": 44500,
-          "final_formatted": "89 руб.",
-          "original_formatted": "445 руб.",
-          "discount": 80
-        },
-        "us": {
-          "currency": "USD",
-          "final": 199,
-          "original": 999,
-          "final_formatted": "$1.99",
-          "original_formatted": "$9.99",
-          "discount": 80
-        },
-        "kz": {
-          "currency": "KZT",
-          "final": 57600,
-          "original": 288000,
-          "final_formatted": "576₸",
-          "original_formatted": "2 880₸",
-          "discount": 80
-        },
-        "ua": {
-          "currency": "UAH",
-          "final": 4800,
-          "original": 24000,
-          "final_formatted": "48₴",
-          "original_formatted": "240₴",
-          "discount": 80
-        }
-      }
-    },
-    {
       "appid": 10,
       "name": "Counter-Strike",
       "discount": 80,
@@ -2289,87 +2203,87 @@
       }
     },
     {
-      "appid": 236850,
-      "name": "Europa Universalis IV",
+      "appid": 1184370,
+      "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
       "discount": 80,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg",
-      "url": "https://store.steampowered.com/app/236850/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184370/header.jpg",
+      "url": "https://store.steampowered.com/app/1184370/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 73100,
-          "original": 365900,
-          "final_formatted": "731 руб.",
-          "original_formatted": "3659 руб.",
+          "final": 11900,
+          "original": 59900,
+          "final_formatted": "119 руб.",
+          "original_formatted": "599 руб.",
           "discount": 80
         },
         "us": {
           "currency": "USD",
-          "final": 1199,
-          "original": 5999,
-          "final_formatted": "$11.99",
-          "original_formatted": "$59.99",
+          "final": 399,
+          "original": 1999,
+          "final_formatted": "$3.99",
+          "original_formatted": "$19.99",
           "discount": 80
         },
         "kz": {
           "currency": "KZT",
-          "final": 482000,
-          "original": 2410000,
-          "final_formatted": "4 820₸",
-          "original_formatted": "24 100₸",
+          "final": 79900,
+          "original": 399900,
+          "final_formatted": "799₸",
+          "original_formatted": "3 999₸",
           "discount": 80
         },
         "ua": {
           "currency": "UAH",
-          "final": 32100,
-          "original": 160900,
-          "final_formatted": "321₴",
-          "original_formatted": "1 609₴",
+          "final": 5900,
+          "original": 29900,
+          "final_formatted": "59₴",
+          "original_formatted": "299₴",
           "discount": 80
         }
       }
     },
     {
-      "appid": 307960,
-      "name": "IL-2 Sturmovik: Battle of Stalingrad",
+      "appid": 240,
+      "name": "Counter-Strike: Source",
       "discount": 80,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307960/header.jpg",
-      "url": "https://store.steampowered.com/app/307960/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/240/header.jpg",
+      "url": "https://store.steampowered.com/app/240/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 39900,
-          "original": 199900,
-          "final_formatted": "399 руб.",
-          "original_formatted": "1999 руб.",
+          "final": 8900,
+          "original": 44500,
+          "final_formatted": "89 руб.",
+          "original_formatted": "445 руб.",
           "discount": 80
         },
         "us": {
           "currency": "USD",
-          "final": 999,
-          "original": 4999,
-          "final_formatted": "$9.99",
-          "original_formatted": "$49.99",
+          "final": 199,
+          "original": 999,
+          "final_formatted": "$1.99",
+          "original_formatted": "$9.99",
           "discount": 80
         },
         "kz": {
           "currency": "KZT",
-          "final": 198000,
-          "original": 990000,
-          "final_formatted": "1 980₸",
-          "original_formatted": "9 900₸",
+          "final": 57600,
+          "original": 288000,
+          "final_formatted": "576₸",
+          "original_formatted": "2 880₸",
           "discount": 80
         },
         "ua": {
           "currency": "UAH",
-          "final": 18500,
-          "original": 92500,
-          "final_formatted": "185₴",
-          "original_formatted": "925₴",
+          "final": 4800,
+          "original": 24000,
+          "final_formatted": "48₴",
+          "original_formatted": "240₴",
           "discount": 80
         }
       }
@@ -2441,24 +2355,22 @@
           "final_formatted": "$9.99",
           "original_formatted": "$39.99",
           "discount": 75
-        }
-      }
-    },
-    {
-      "appid": 3008740,
-      "name": "Winter Burrow",
-      "discount": 78,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008740/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008740/header.jpg",
-      "url": "https://store.steampowered.com/app/3008740/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 35500,
-          "original": 161364,
-          "final_formatted": "355 ₽",
-          "original_formatted": "1613.64 ₽"
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 237500,
+          "original": 950000,
+          "final_formatted": "2 375₸",
+          "original_formatted": "9 500₸",
+          "discount": 75
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 22400,
+          "original": 89900,
+          "final_formatted": "224₴",
+          "original_formatted": "899₴",
+          "discount": 75
         }
       }
     },
@@ -2475,8 +2387,8 @@
           "currency": "RUB",
           "final": 76700,
           "original": 319900,
-          "final_formatted": "767 ₽",
-          "original_formatted": "3199 ₽",
+          "final_formatted": "767 руб.",
+          "original_formatted": "3199 руб.",
           "discount": 76
         },
         "us": {
@@ -2485,6 +2397,22 @@
           "original": 5999,
           "final_formatted": "$14.39",
           "original_formatted": "$59.99",
+          "discount": 76
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 407700,
+          "original": 1699000,
+          "final_formatted": "4 077₸",
+          "original_formatted": "16 990₸",
+          "discount": 76
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 37400,
+          "original": 155900,
+          "final_formatted": "374₴",
+          "original_formatted": "1 559₴",
           "discount": 76
         }
       }
@@ -2505,6 +2433,30 @@
           "final_formatted": "317 руб.",
           "original_formatted": "1269 руб.",
           "discount": 75
+        },
+        "us": {
+          "currency": "USD",
+          "final": 499,
+          "original": 1999,
+          "final_formatted": "$4.99",
+          "original_formatted": "$19.99",
+          "discount": 75
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 130000,
+          "original": 520000,
+          "final_formatted": "1 300₸",
+          "original_formatted": "5 200₸",
+          "discount": 75
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 10000,
+          "original": 40000,
+          "final_formatted": "100₴",
+          "original_formatted": "400₴",
+          "discount": 75
         }
       }
     },
@@ -2520,9 +2472,10 @@
         "ru": {
           "currency": "RUB",
           "final": 39900,
-          "original": 159600,
-          "final_formatted": "399 ₽",
-          "original_formatted": "1596 ₽"
+          "original": 159900,
+          "final_formatted": "399 руб.",
+          "original_formatted": "1599 руб.",
+          "discount": 75
         },
         "us": {
           "currency": "USD",
@@ -2530,6 +2483,22 @@
           "original": 4999,
           "final_formatted": "$12.49",
           "original_formatted": "$49.99",
+          "discount": 75
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 249900,
+          "original": 999900,
+          "final_formatted": "2 499₸",
+          "original_formatted": "9 999₸",
+          "discount": 75
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 19900,
+          "original": 79900,
+          "final_formatted": "199₴",
+          "original_formatted": "799₴",
           "discount": 75
         }
       }
@@ -2546,9 +2515,34 @@
         "ru": {
           "currency": "RUB",
           "final": 68700,
-          "original": 274800,
-          "final_formatted": "687 ₽",
-          "original_formatted": "2748 ₽"
+          "original": 274900,
+          "final_formatted": "687 руб.",
+          "original_formatted": "2749 руб.",
+          "discount": 75
+        },
+        "us": {
+          "currency": "USD",
+          "final": 999,
+          "original": 3999,
+          "final_formatted": "$9.99",
+          "original_formatted": "$39.99",
+          "discount": 75
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 324900,
+          "original": 1299900,
+          "final_formatted": "3 249₸",
+          "original_formatted": "12 999₸",
+          "discount": 75
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 18900,
+          "original": 75900,
+          "final_formatted": "189₴",
+          "original_formatted": "759₴",
+          "discount": 75
         }
       }
     },
@@ -2564,27 +2558,34 @@
         "ru": {
           "currency": "RUB",
           "final": 31700,
-          "original": 126800,
-          "final_formatted": "317 ₽",
-          "original_formatted": "1268 ₽"
-        }
-      }
-    },
-    {
-      "appid": 264710,
-      "name": "Subnautica",
-      "discount": 75,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
-      "url": "https://store.steampowered.com/app/264710/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 45000,
-          "original": 180000,
-          "final_formatted": "450 ₽",
-          "original_formatted": "1800 ₽"
+          "original": 126900,
+          "final_formatted": "317 руб.",
+          "original_formatted": "1269 руб.",
+          "discount": 75
+        },
+        "us": {
+          "currency": "USD",
+          "final": 499,
+          "original": 1999,
+          "final_formatted": "$4.99",
+          "original_formatted": "$19.99",
+          "discount": 75
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 130000,
+          "original": 520000,
+          "final_formatted": "1 300₸",
+          "original_formatted": "5 200₸",
+          "discount": 75
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 10000,
+          "original": 40000,
+          "final_formatted": "100₴",
+          "original_formatted": "400₴",
+          "discount": 75
         }
       }
     },
@@ -2601,8 +2602,9 @@
           "currency": "RUB",
           "final": 105500,
           "original": 422000,
-          "final_formatted": "1055 ₽",
-          "original_formatted": "4220 ₽"
+          "final_formatted": "1055 руб.",
+          "original_formatted": "4220 руб.",
+          "discount": 75
         },
         "us": {
           "currency": "USD",
@@ -2610,6 +2612,41 @@
           "original": 4499,
           "final_formatted": "$11.24",
           "original_formatted": "$44.99",
+          "discount": 75
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 537000,
+          "original": 2148000,
+          "final_formatted": "5 370₸",
+          "original_formatted": "21 480₸",
+          "discount": 75
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 41100,
+          "original": 164500,
+          "final_formatted": "411₴",
+          "original_formatted": "1 645₴",
+          "discount": 75
+        }
+      }
+    },
+    {
+      "appid": 264710,
+      "name": "Subnautica",
+      "discount": 75,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg",
+      "url": "https://store.steampowered.com/app/264710/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 45000,
+          "original": 180000,
+          "final_formatted": "450 руб.",
+          "original_formatted": "1800 руб.",
           "discount": 75
         }
       }
@@ -2629,13 +2666,31 @@
           "original": 79600,
           "final_formatted": "199 ₽",
           "original_formatted": "796 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1850570,
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "discount": 75,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg",
+      "url": "https://store.steampowered.com/app/1850570/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 82400,
+          "original": 329600,
+          "final_formatted": "824 ₽",
+          "original_formatted": "3296 ₽"
         },
-        "us": {
-          "currency": "USD",
-          "final": 499,
-          "original": 1999,
-          "final_formatted": "$4.99",
-          "original_formatted": "$19.99",
+        "kz": {
+          "currency": "KZT",
+          "final": 387500,
+          "original": 1550000,
+          "final_formatted": "3 875₸",
+          "original_formatted": "15 500₸",
           "discount": 75
         }
       }
@@ -2655,42 +2710,14 @@
           "original": 120000,
           "final_formatted": "300 ₽",
           "original_formatted": "1200 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1850570,
-      "name": "DEATH STRANDING DIRECTOR'S CUT",
-      "discount": 75,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg",
-      "url": "https://store.steampowered.com/app/1850570/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 82400,
-          "original": 329600,
-          "final_formatted": "824 ₽",
-          "original_formatted": "3296 ₽"
-        }
-      }
-    },
-    {
-      "appid": 699130,
-      "name": "World War Z",
-      "discount": 75,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/header.jpg",
-      "url": "https://store.steampowered.com/app/699130/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 39900,
-          "original": 159600,
-          "final_formatted": "399 ₽",
-          "original_formatted": "1596 ₽"
+        },
+        "us": {
+          "currency": "USD",
+          "final": 874,
+          "original": 3499,
+          "final_formatted": "$8.74",
+          "original_formatted": "$34.99",
+          "discount": 75
         }
       }
     },
@@ -2713,6 +2740,25 @@
       }
     },
     {
+      "appid": 699130,
+      "name": "World War Z",
+      "discount": 75,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/699130/header.jpg",
+      "url": "https://store.steampowered.com/app/699130/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 39900,
+          "original": 159900,
+          "final_formatted": "399 руб.",
+          "original_formatted": "1599 руб.",
+          "discount": 75
+        }
+      }
+    },
+    {
       "appid": 495420,
       "name": "State of Decay 2: Juggernaut Edition",
       "discount": 75,
@@ -2727,6 +2773,14 @@
           "original": 59600,
           "final_formatted": "149 ₽",
           "original_formatted": "596 ₽"
+        },
+        "us": {
+          "currency": "USD",
+          "final": 749,
+          "original": 2999,
+          "final_formatted": "$7.49",
+          "original_formatted": "$29.99",
+          "discount": 75
         }
       }
     },
@@ -2757,32 +2811,6 @@
       }
     },
     {
-      "appid": 546560,
-      "name": "Half-Life: Alyx",
-      "discount": 75,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
-      "url": "https://store.steampowered.com/app/546560/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 66250,
-          "original": 265000,
-          "final_formatted": "662.50 ₽",
-          "original_formatted": "2650 ₽"
-        },
-        "us": {
-          "currency": "USD",
-          "final": 1499,
-          "original": 5999,
-          "final_formatted": "$14.99",
-          "original_formatted": "$59.99",
-          "discount": 75
-        }
-      }
-    },
-    {
       "appid": 244210,
       "name": "Assetto Corsa",
       "discount": 75,
@@ -2797,24 +2825,50 @@
           "original": 70800,
           "final_formatted": "177 ₽",
           "original_formatted": "708 ₽"
+        },
+        "us": {
+          "currency": "USD",
+          "final": 499,
+          "original": 1999,
+          "final_formatted": "$4.99",
+          "original_formatted": "$19.99",
+          "discount": 75
         }
       }
     },
     {
-      "appid": 784150,
-      "name": "Workers &amp; Resources: Soviet Republic",
+      "appid": 546560,
+      "name": "Half-Life: Alyx",
       "discount": 75,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg",
-      "url": "https://store.steampowered.com/app/784150/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg",
+      "url": "https://store.steampowered.com/app/546560/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 37400,
-          "original": 149600,
-          "final_formatted": "374 ₽",
-          "original_formatted": "1496 ₽"
+          "final": 66250,
+          "original": 265000,
+          "final_formatted": "662.50 ₽",
+          "original_formatted": "2650 ₽"
+        }
+      }
+    },
+    {
+      "appid": 848450,
+      "name": "Subnautica: Below Zero",
+      "discount": 75,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg",
+      "url": "https://store.steampowered.com/app/848450/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 45000,
+          "original": 180000,
+          "final_formatted": "450 ₽",
+          "original_formatted": "1800 ₽"
         }
       }
     },
@@ -2845,32 +2899,6 @@
       }
     },
     {
-      "appid": 848450,
-      "name": "Subnautica: Below Zero",
-      "discount": 75,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/848450/header.jpg",
-      "url": "https://store.steampowered.com/app/848450/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 45000,
-          "original": 180000,
-          "final_formatted": "450 ₽",
-          "original_formatted": "1800 ₽"
-        },
-        "us": {
-          "currency": "USD",
-          "final": 749,
-          "original": 2999,
-          "final_formatted": "$7.49",
-          "original_formatted": "$29.99",
-          "discount": 75
-        }
-      }
-    },
-    {
       "appid": 1092790,
       "name": "Inscryption",
       "discount": 75,
@@ -2885,32 +2913,24 @@
           "original": 54800,
           "final_formatted": "137 ₽",
           "original_formatted": "548 ₽"
-        },
-        "us": {
-          "currency": "USD",
-          "final": 499,
-          "original": 1999,
-          "final_formatted": "$4.99",
-          "original_formatted": "$19.99",
-          "discount": 75
         }
       }
     },
     {
-      "appid": 2138710,
-      "name": "Sifu",
+      "appid": 784150,
+      "name": "Workers &amp; Resources: Soviet Republic",
       "discount": 75,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
-      "url": "https://store.steampowered.com/app/2138710/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/784150/header.jpg",
+      "url": "https://store.steampowered.com/app/784150/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 29900,
-          "original": 119600,
-          "final_formatted": "299 ₽",
-          "original_formatted": "1196 ₽"
+          "final": 37400,
+          "original": 149600,
+          "final_formatted": "374 ₽",
+          "original_formatted": "1496 ₽"
         }
       }
     },
@@ -2929,13 +2949,31 @@
           "original": 142800,
           "final_formatted": "357 ₽",
           "original_formatted": "1428 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2138710,
+      "name": "Sifu",
+      "discount": 75,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
+      "url": "https://store.steampowered.com/app/2138710/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 29900,
+          "original": 119600,
+          "final_formatted": "299 ₽",
+          "original_formatted": "1196 ₽"
         },
         "us": {
           "currency": "USD",
-          "final": 499,
-          "original": 1999,
-          "final_formatted": "$4.99",
-          "original_formatted": "$19.99",
+          "final": 999,
+          "original": 3999,
+          "final_formatted": "$9.99",
+          "original_formatted": "$39.99",
           "discount": 75
         }
       }
@@ -2956,6 +2994,22 @@
           "final_formatted": "297 ₽",
           "original_formatted": "1100 ₽",
           "discount": 73
+        },
+        "kz": {
+          "currency": "KZT",
+          "final": 205200,
+          "original": 760000,
+          "final_formatted": "2052 ₸",
+          "original_formatted": "7600 ₸",
+          "discount": 73
+        },
+        "ua": {
+          "currency": "UAH",
+          "final": 16200,
+          "original": 60000,
+          "final_formatted": "162 ₴",
+          "original_formatted": "600 ₴",
+          "discount": 73
         }
       }
     },
@@ -2974,6 +3028,14 @@
           "original": 222222,
           "final_formatted": "600 ₽",
           "original_formatted": "2222.22 ₽"
+        },
+        "us": {
+          "currency": "USD",
+          "final": 1749,
+          "original": 3499,
+          "final_formatted": "$17.49",
+          "original_formatted": "$34.99",
+          "discount": 50
         }
       }
     },
@@ -3086,42 +3148,6 @@
       }
     },
     {
-      "appid": 1954200,
-      "name": "Kena: Bridge of Spirits",
-      "discount": 70,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/header.jpg",
-      "url": "https://store.steampowered.com/app/1954200/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 51200,
-          "original": 170667,
-          "final_formatted": "512 ₽",
-          "original_formatted": "1706.67 ₽"
-        }
-      }
-    },
-    {
-      "appid": 457140,
-      "name": "Oxygen Not Included",
-      "discount": 70,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg",
-      "url": "https://store.steampowered.com/app/457140/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 13400,
-          "original": 44667,
-          "final_formatted": "134 ₽",
-          "original_formatted": "446.67 ₽"
-        }
-      }
-    },
-    {
       "appid": 529340,
       "name": "Victoria 3",
       "discount": 70,
@@ -3136,42 +3162,6 @@
           "original": 304667,
           "final_formatted": "914 ₽",
           "original_formatted": "3046.67 ₽"
-        }
-      }
-    },
-    {
-      "appid": 850190,
-      "name": "Goat Simulator 3",
-      "discount": 70,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/header.jpg",
-      "url": "https://store.steampowered.com/app/850190/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 33000,
-          "original": 110000,
-          "final_formatted": "330 ₽",
-          "original_formatted": "1100 ₽"
-        }
-      }
-    },
-    {
-      "appid": 477160,
-      "name": "Human Fall Flat",
-      "discount": 70,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/header.jpg",
-      "url": "https://store.steampowered.com/app/477160/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 19900,
-          "original": 66333,
-          "final_formatted": "199 ₽",
-          "original_formatted": "663.33 ₽"
         }
       }
     },
@@ -3194,6 +3184,78 @@
       }
     },
     {
+      "appid": 457140,
+      "name": "Oxygen Not Included",
+      "discount": 70,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/457140/header.jpg",
+      "url": "https://store.steampowered.com/app/457140/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 13400,
+          "original": 44667,
+          "final_formatted": "134 ₽",
+          "original_formatted": "446.67 ₽"
+        }
+      }
+    },
+    {
+      "appid": 850190,
+      "name": "Goat Simulator 3",
+      "discount": 70,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/header.jpg",
+      "url": "https://store.steampowered.com/app/850190/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 33000,
+          "original": 110000,
+          "final_formatted": "330 ₽",
+          "original_formatted": "1100 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1954200,
+      "name": "Kena: Bridge of Spirits",
+      "discount": 70,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1954200/header.jpg",
+      "url": "https://store.steampowered.com/app/1954200/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 51200,
+          "original": 170667,
+          "final_formatted": "512 ₽",
+          "original_formatted": "1706.67 ₽"
+        }
+      }
+    },
+    {
+      "appid": 477160,
+      "name": "Human Fall Flat",
+      "discount": 70,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/header.jpg",
+      "url": "https://store.steampowered.com/app/477160/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 19900,
+          "original": 66333,
+          "final_formatted": "199 ₽",
+          "original_formatted": "663.33 ₽"
+        }
+      }
+    },
+    {
       "appid": 1182900,
       "name": "A Plague Tale: Requiem",
       "discount": 70,
@@ -3208,6 +3270,42 @@
           "original": 279667,
           "final_formatted": "839 ₽",
           "original_formatted": "2796.67 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1611600,
+      "name": "WARNO",
+      "discount": 70,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1611600/header.jpg",
+      "url": "https://store.steampowered.com/app/1611600/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 74900,
+          "original": 249667,
+          "final_formatted": "749 ₽",
+          "original_formatted": "2496.67 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1676840,
+      "name": "For The King II",
+      "discount": 70,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1676840/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1676840/header.jpg",
+      "url": "https://store.steampowered.com/app/1676840/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 41900,
+          "original": 139667,
+          "final_formatted": "419 ₽",
+          "original_formatted": "1396.67 ₽"
         }
       }
     },
@@ -3266,24 +3364,6 @@
       }
     },
     {
-      "appid": 1501750,
-      "name": "Lords of the Fallen",
-      "discount": 67,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501750/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501750/header.jpg",
-      "url": "https://store.steampowered.com/app/1501750/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 65900,
-          "original": 199697,
-          "final_formatted": "659 ₽",
-          "original_formatted": "1996.97 ₽"
-        }
-      }
-    },
-    {
       "appid": 1458140,
       "name": "Pacific Drive",
       "discount": 67,
@@ -3320,6 +3400,24 @@
       }
     },
     {
+      "appid": 1501750,
+      "name": "Lords of the Fallen",
+      "discount": 67,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501750/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501750/header.jpg",
+      "url": "https://store.steampowered.com/app/1501750/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 65900,
+          "original": 199697,
+          "final_formatted": "659 ₽",
+          "original_formatted": "1996.97 ₽"
+        }
+      }
+    },
+    {
       "appid": 1190970,
       "name": "House Flipper 2",
       "discount": 66,
@@ -3334,24 +3432,6 @@
           "original": 218235,
           "final_formatted": "742 ₽",
           "original_formatted": "2182.35 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1256670,
-      "name": "Library Of Ruina",
-      "discount": 66,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/header.jpg",
-      "url": "https://store.steampowered.com/app/1256670/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 32300,
-          "original": 95000,
-          "final_formatted": "323 ₽",
-          "original_formatted": "950 ₽"
         }
       }
     },
@@ -3387,8 +3467,7 @@
           "final": 89600,
           "original": 224000,
           "final_formatted": "896 ₽",
-          "original_formatted": "2240 ₽",
-          "discount": 60
+          "original_formatted": "2240 ₽"
         }
       }
     },
@@ -3519,42 +3598,6 @@
       }
     },
     {
-      "appid": 881100,
-      "name": "Noita",
-      "discount": 60,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881100/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881100/header.jpg",
-      "url": "https://store.steampowered.com/app/881100/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 17400,
-          "original": 43500,
-          "final_formatted": "174 ₽",
-          "original_formatted": "435 ₽"
-        }
-      }
-    },
-    {
-      "appid": 513710,
-      "name": "SCUM",
-      "discount": 60,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/header.jpg",
-      "url": "https://store.steampowered.com/app/513710/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 100000,
-          "original": 250000,
-          "final_formatted": "1000 ₽",
-          "original_formatted": "2500 ₽"
-        }
-      }
-    },
-    {
       "appid": 233860,
       "name": "Kenshi",
       "discount": 60,
@@ -3569,6 +3612,24 @@
           "original": 110000,
           "final_formatted": "440 ₽",
           "original_formatted": "1100 ₽"
+        }
+      }
+    },
+    {
+      "appid": 881100,
+      "name": "Noita",
+      "discount": 60,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881100/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881100/header.jpg",
+      "url": "https://store.steampowered.com/app/881100/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 17400,
+          "original": 43500,
+          "final_formatted": "174 ₽",
+          "original_formatted": "435 ₽"
         }
       }
     },
@@ -3699,24 +3760,6 @@
       }
     },
     {
-      "appid": 2968420,
-      "name": "PowerWash Simulator 2",
-      "discount": 51,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/header.jpg",
-      "url": "https://store.steampowered.com/app/2968420/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 66000,
-          "original": 134694,
-          "final_formatted": "660 ₽",
-          "original_formatted": "1346.94 ₽"
-        }
-      }
-    },
-    {
       "appid": 252490,
       "name": "Rust",
       "discount": 50,
@@ -3730,7 +3773,8 @@
           "final": 84950,
           "original": 169900,
           "final_formatted": "849.50 ₽",
-          "original_formatted": "1699 ₽"
+          "original_formatted": "1699 ₽",
+          "discount": 50
         }
       }
     },
@@ -3749,24 +3793,6 @@
           "original": 322000,
           "final_formatted": "1610 ₽",
           "original_formatted": "3220 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1172710,
-      "name": "Dune: Awakening",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
-      "url": "https://store.steampowered.com/app/1172710/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 149500,
-          "original": 299000,
-          "final_formatted": "1495 ₽",
-          "original_formatted": "2990 ₽"
         }
       }
     },
@@ -3803,6 +3829,24 @@
           "original": 38400,
           "final_formatted": "192 ₽",
           "original_formatted": "384 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1172710,
+      "name": "Dune: Awakening",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/header.jpg",
+      "url": "https://store.steampowered.com/app/1172710/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 149500,
+          "original": 299000,
+          "final_formatted": "1495 ₽",
+          "original_formatted": "2990 ₽"
         }
       }
     },
@@ -3861,6 +3905,24 @@
       }
     },
     {
+      "appid": 1167630,
+      "name": "Teardown",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
+      "url": "https://store.steampowered.com/app/1167630/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 69900,
+          "original": 139800,
+          "final_formatted": "699 ₽",
+          "original_formatted": "1398 ₽"
+        }
+      }
+    },
+    {
       "appid": 4000,
       "name": "Garry's Mod",
       "discount": 50,
@@ -3879,20 +3941,20 @@
       }
     },
     {
-      "appid": 1167630,
-      "name": "Teardown",
+      "appid": 2625420,
+      "name": "Drive Beyond Horizons",
       "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/header.jpg",
-      "url": "https://store.steampowered.com/app/1167630/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2625420/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2625420/header.jpg",
+      "url": "https://store.steampowered.com/app/2625420/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 69900,
-          "original": 139800,
-          "final_formatted": "699 ₽",
-          "original_formatted": "1398 ₽"
+          "final": 37500,
+          "original": 75000,
+          "final_formatted": "375 ₽",
+          "original_formatted": "750 ₽"
         }
       }
     },
@@ -3933,24 +3995,6 @@
       }
     },
     {
-      "appid": 2625420,
-      "name": "Drive Beyond Horizons",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2625420/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2625420/header.jpg",
-      "url": "https://store.steampowered.com/app/2625420/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 37500,
-          "original": 75000,
-          "final_formatted": "375 ₽",
-          "original_formatted": "750 ₽"
-        }
-      }
-    },
-    {
       "appid": 602960,
       "name": "Barotrauma",
       "discount": 50,
@@ -3987,24 +4031,6 @@
       }
     },
     {
-      "appid": 2104890,
-      "name": "RoadCraft",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104890/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104890/header.jpg",
-      "url": "https://store.steampowered.com/app/2104890/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 124900,
-          "original": 249800,
-          "final_formatted": "1249 ₽",
-          "original_formatted": "2498 ₽"
-        }
-      }
-    },
-    {
       "appid": 747660,
       "name": "Five Nights at Freddy's: Security Breach",
       "discount": 50,
@@ -4023,6 +4049,24 @@
       }
     },
     {
+      "appid": 2104890,
+      "name": "RoadCraft",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104890/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2104890/header.jpg",
+      "url": "https://store.steampowered.com/app/2104890/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 124900,
+          "original": 249800,
+          "final_formatted": "1249 ₽",
+          "original_formatted": "2498 ₽"
+        }
+      }
+    },
+    {
       "appid": 1809540,
       "name": "Nine Sols",
       "discount": 50,
@@ -4037,6 +4081,42 @@
           "original": 110000,
           "final_formatted": "550 ₽",
           "original_formatted": "1100 ₽"
+        }
+      }
+    },
+    {
+      "appid": 440900,
+      "name": "Conan Exiles Enhanced",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/header.jpg",
+      "url": "https://store.steampowered.com/app/440900/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 105000,
+          "original": 210000,
+          "final_formatted": "1050 ₽",
+          "original_formatted": "2100 ₽"
+        }
+      }
+    },
+    {
+      "appid": 588650,
+      "name": "Dead Cells",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
+      "url": "https://store.steampowered.com/app/588650/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 24900,
+          "original": 49800,
+          "final_formatted": "249 ₽",
+          "original_formatted": "498 ₽"
         }
       }
     },
@@ -4077,42 +4157,6 @@
       }
     },
     {
-      "appid": 588650,
-      "name": "Dead Cells",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg",
-      "url": "https://store.steampowered.com/app/588650/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 24900,
-          "original": 49800,
-          "final_formatted": "249 ₽",
-          "original_formatted": "498 ₽"
-        }
-      }
-    },
-    {
-      "appid": 440900,
-      "name": "Conan Exiles Enhanced",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440900/header.jpg",
-      "url": "https://store.steampowered.com/app/440900/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 105000,
-          "original": 210000,
-          "final_formatted": "1050 ₽",
-          "original_formatted": "2100 ₽"
-        }
-      }
-    },
-    {
       "appid": 3375780,
       "name": "Trails in the Sky 1st Chapter",
       "discount": 50,
@@ -4127,24 +4171,6 @@
           "original": 190000,
           "final_formatted": "950 ₽",
           "original_formatted": "1900 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1129580,
-      "name": "Medieval Dynasty",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg",
-      "url": "https://store.steampowered.com/app/1129580/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 74900,
-          "original": 149800,
-          "final_formatted": "749 ₽",
-          "original_formatted": "1498 ₽"
         }
       }
     },
@@ -4167,12 +4193,174 @@
       }
     },
     {
+      "appid": 1129580,
+      "name": "Medieval Dynasty",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1129580/header.jpg",
+      "url": "https://store.steampowered.com/app/1129580/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 74900,
+          "original": 149800,
+          "final_formatted": "749 ₽",
+          "original_formatted": "1498 ₽"
+        }
+      }
+    },
+    {
       "appid": 2214821,
       "name": "Atomic Heart - Annihilation Instinct",
       "discount": 50,
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214821/header.jpg",
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214821/header.jpg",
       "url": "https://store.steampowered.com/app/2214821/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 19900,
+          "original": 39800,
+          "final_formatted": "199 ₽",
+          "original_formatted": "398 ₽"
+        }
+      }
+    },
+    {
+      "appid": 322170,
+      "name": "Geometry Dash",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg",
+      "url": "https://store.steampowered.com/app/322170/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 10000,
+          "original": 20000,
+          "final_formatted": "100 ₽",
+          "original_formatted": "200 ₽"
+        }
+      }
+    },
+    {
+      "appid": 244850,
+      "name": "Space Engineers",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/header.jpg",
+      "url": "https://store.steampowered.com/app/244850/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 80000,
+          "original": 160000,
+          "final_formatted": "800 ₽",
+          "original_formatted": "1600 ₽"
+        }
+      }
+    },
+    {
+      "appid": 337320,
+      "name": "Paint the Town Red",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337320/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337320/header.jpg",
+      "url": "https://store.steampowered.com/app/337320/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 35500,
+          "original": 71000,
+          "final_formatted": "355 ₽",
+          "original_formatted": "710 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1066890,
+      "name": "Automobilista 2",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/header.jpg",
+      "url": "https://store.steampowered.com/app/1066890/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 36200,
+          "original": 72400,
+          "final_formatted": "362 ₽",
+          "original_formatted": "724 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1663850,
+      "name": "REPLACED",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/header.jpg",
+      "url": "https://store.steampowered.com/app/1663850/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 49700,
+          "original": 99400,
+          "final_formatted": "497 ₽",
+          "original_formatted": "994 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1392860,
+      "name": "Little Nightmares III",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1392860/header.jpg",
+      "url": "https://store.steampowered.com/app/1392860/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 142400,
+          "original": 284800,
+          "final_formatted": "1424 ₽",
+          "original_formatted": "2848 ₽"
+        }
+      }
+    },
+    {
+      "appid": 4132150,
+      "name": "Tainted Grail: The Fall of Avalon - Sanctuary of Sarras DLC",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132150/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132150/header.jpg",
+      "url": "https://store.steampowered.com/app/4132150/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 27500,
+          "original": 55000,
+          "final_formatted": "275 ₽",
+          "original_formatted": "550 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2214822,
+      "name": "Atomic Heart - Trapped in Limbo",
+      "discount": 50,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214822/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214822/header.jpg",
+      "url": "https://store.steampowered.com/app/2214822/",
       "discount_expiration": null,
       "prices": {
         "ru": {
@@ -4203,42 +4391,6 @@
       }
     },
     {
-      "appid": 244850,
-      "name": "Space Engineers",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/header.jpg",
-      "url": "https://store.steampowered.com/app/244850/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 80000,
-          "original": 160000,
-          "final_formatted": "800 ₽",
-          "original_formatted": "1600 ₽"
-        }
-      }
-    },
-    {
-      "appid": 322170,
-      "name": "Geometry Dash",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg",
-      "url": "https://store.steampowered.com/app/322170/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 10000,
-          "original": 20000,
-          "final_formatted": "100 ₽",
-          "original_formatted": "200 ₽"
-        }
-      }
-    },
-    {
       "appid": 2605790,
       "name": "Deep Rock Galactic: Rogue Core",
       "discount": 50,
@@ -4257,110 +4409,56 @@
       }
     },
     {
-      "appid": 2214822,
-      "name": "Atomic Heart - Trapped in Limbo",
+      "appid": 925580,
+      "name": "Euro Truck Simulator 2 - Beyond the Baltic Sea",
       "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214822/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2214822/header.jpg",
-      "url": "https://store.steampowered.com/app/2214822/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/925580/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/925580/header.jpg",
+      "url": "https://store.steampowered.com/app/925580/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 19900,
-          "original": 39800,
-          "final_formatted": "199 ₽",
-          "original_formatted": "398 ₽"
+          "final": 55800,
+          "original": 111600,
+          "final_formatted": "558 ₽",
+          "original_formatted": "1116 ₽"
         }
       }
     },
     {
-      "appid": 4132150,
-      "name": "Tainted Grail: The Fall of Avalon - Sanctuary of Sarras DLC",
+      "appid": 280680,
+      "name": "Krita",
       "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132150/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4132150/header.jpg",
-      "url": "https://store.steampowered.com/app/4132150/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280680/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280680/header.jpg",
+      "url": "https://store.steampowered.com/app/280680/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 27500,
-          "original": 55000,
-          "final_formatted": "275 ₽",
-          "original_formatted": "550 ₽"
+          "final": 19200,
+          "original": 38400,
+          "final_formatted": "192 ₽",
+          "original_formatted": "384 ₽"
         }
       }
     },
     {
-      "appid": 1663850,
-      "name": "REPLACED",
+      "appid": 2753900,
+      "name": "The King is Watching",
       "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/header.jpg",
-      "url": "https://store.steampowered.com/app/1663850/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/header.jpg",
+      "url": "https://store.steampowered.com/app/2753900/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 49700,
-          "original": 99400,
-          "final_formatted": "497 ₽",
-          "original_formatted": "994 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1066890,
-      "name": "Automobilista 2",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1066890/header.jpg",
-      "url": "https://store.steampowered.com/app/1066890/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 36200,
-          "original": 72400,
-          "final_formatted": "362 ₽",
-          "original_formatted": "724 ₽"
-        }
-      }
-    },
-    {
-      "appid": 337320,
-      "name": "Paint the Town Red",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337320/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/337320/header.jpg",
-      "url": "https://store.steampowered.com/app/337320/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 35500,
-          "original": 71000,
-          "final_formatted": "355 ₽",
-          "original_formatted": "710 ₽"
-        }
-      }
-    },
-    {
-      "appid": 3691330,
-      "name": "Call to Arms - Gates of Hell: Finest Hour",
-      "discount": 50,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3691330/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3691330/header.jpg",
-      "url": "https://store.steampowered.com/app/3691330/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 55000,
-          "original": 110000,
-          "final_formatted": "550 ₽",
-          "original_formatted": "1100 ₽"
+          "final": 24900,
+          "original": 49800,
+          "final_formatted": "249 ₽",
+          "original_formatted": "498 ₽"
         }
       }
     },
@@ -4397,42 +4495,6 @@
           "original": 42727,
           "final_formatted": "235 ₽",
           "original_formatted": "427.27 ₽"
-        }
-      }
-    },
-    {
-      "appid": 2399420,
-      "name": "Le Mans Ultimate",
-      "discount": 45,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/header.jpg",
-      "url": "https://store.steampowered.com/app/2399420/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 192400,
-          "original": 349818,
-          "final_formatted": "1924 ₽",
-          "original_formatted": "3498.18 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1217060,
-      "name": "Gunfire Reborn",
-      "discount": 45,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/header.jpg",
-      "url": "https://store.steampowered.com/app/1217060/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 34300,
-          "original": 62364,
-          "final_formatted": "343 ₽",
-          "original_formatted": "623.64 ₽"
         }
       }
     },
@@ -4508,24 +4570,6 @@
       }
     },
     {
-      "appid": 1145350,
-      "name": "Hades II",
-      "discount": 40,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
-      "url": "https://store.steampowered.com/app/1145350/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 66000,
-          "original": 110000,
-          "final_formatted": "660 ₽",
-          "original_formatted": "1100 ₽"
-        }
-      }
-    },
-    {
       "appid": 3949040,
       "name": "RV There Yet?",
       "discount": 40,
@@ -4544,6 +4588,24 @@
       }
     },
     {
+      "appid": 1145350,
+      "name": "Hades II",
+      "discount": 40,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/header.jpg",
+      "url": "https://store.steampowered.com/app/1145350/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 66000,
+          "original": 110000,
+          "final_formatted": "660 ₽",
+          "original_formatted": "1100 ₽"
+        }
+      }
+    },
+    {
       "appid": 4704690,
       "name": "MECCHA CHAMELEON",
       "discount": 40,
@@ -4558,42 +4620,6 @@
           "original": 29000,
           "final_formatted": "174 ₽",
           "original_formatted": "290 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1812450,
-      "name": "Bellwright",
-      "discount": 40,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812450/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812450/header.jpg",
-      "url": "https://store.steampowered.com/app/1812450/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 66000,
-          "original": 110000,
-          "final_formatted": "660 ₽",
-          "original_formatted": "1100 ₽"
-        }
-      }
-    },
-    {
-      "appid": 2057760,
-      "name": "Esoteric Ebb",
-      "discount": 40,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057760/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057760/header.jpg",
-      "url": "https://store.steampowered.com/app/2057760/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 52800,
-          "original": 88000,
-          "final_formatted": "528 ₽",
-          "original_formatted": "880 ₽"
         }
       }
     },
@@ -4634,20 +4660,38 @@
       }
     },
     {
-      "appid": 5563270,
-      "name": "Fire Up the Stadium",
+      "appid": 1812450,
+      "name": "Bellwright",
       "discount": 40,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563270/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563270/header.jpg",
-      "url": "https://store.steampowered.com/app/5563270/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812450/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812450/header.jpg",
+      "url": "https://store.steampowered.com/app/1812450/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 17812,
-          "original": 29687,
-          "final_formatted": "178.12 ₽",
-          "original_formatted": "296.87 ₽"
+          "final": 66000,
+          "original": 110000,
+          "final_formatted": "660 ₽",
+          "original_formatted": "1100 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2057760,
+      "name": "Esoteric Ebb",
+      "discount": 40,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057760/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2057760/header.jpg",
+      "url": "https://store.steampowered.com/app/2057760/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 52800,
+          "original": 88000,
+          "final_formatted": "528 ₽",
+          "original_formatted": "880 ₽"
         }
       }
     },
@@ -4670,20 +4714,20 @@
       }
     },
     {
-      "appid": 4107840,
-      "name": "Active Matter - Upgrade to Deluxe Edition",
+      "appid": 5563270,
+      "name": "Fire Up the Stadium",
       "discount": 40,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4107840/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4107840/header.jpg",
-      "url": "https://store.steampowered.com/app/4107840/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563270/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563270/header.jpg",
+      "url": "https://store.steampowered.com/app/5563270/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 0,
-          "original": 0,
-          "final_formatted": "0 ₽",
-          "original_formatted": "0 ₽"
+          "final": 17812,
+          "original": 29687,
+          "final_formatted": "178.12 ₽",
+          "original_formatted": "296.87 ₽"
         }
       }
     },
@@ -4706,24 +4750,6 @@
       }
     },
     {
-      "appid": 2827200,
-      "name": "MIMESIS",
-      "discount": 40,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827200/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827200/header.jpg",
-      "url": "https://store.steampowered.com/app/2827200/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 23100,
-          "original": 38500,
-          "final_formatted": "231 ₽",
-          "original_formatted": "385 ₽"
-        }
-      }
-    },
-    {
       "appid": 945360,
       "name": "Among Us",
       "discount": 40,
@@ -4742,6 +4768,24 @@
       }
     },
     {
+      "appid": 4107840,
+      "name": "Active Matter - Upgrade to Deluxe Edition",
+      "discount": 40,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4107840/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4107840/header.jpg",
+      "url": "https://store.steampowered.com/app/4107840/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 0,
+          "original": 0,
+          "final_formatted": "0 ₽",
+          "original_formatted": "0 ₽"
+        }
+      }
+    },
+    {
       "appid": 1211600,
       "name": "ZED ZONE",
       "discount": 40,
@@ -4756,6 +4800,42 @@
           "original": 46000,
           "final_formatted": "276 ₽",
           "original_formatted": "460 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2827200,
+      "name": "MIMESIS",
+      "discount": 40,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827200/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2827200/header.jpg",
+      "url": "https://store.steampowered.com/app/2827200/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 23100,
+          "original": 38500,
+          "final_formatted": "231 ₽",
+          "original_formatted": "385 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1778820,
+      "name": "TEKKEN 8",
+      "discount": 40,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/header.jpg",
+      "url": "https://store.steampowered.com/app/1778820/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 170900,
+          "original": 284833,
+          "final_formatted": "1709 ₽",
+          "original_formatted": "2848.33 ₽"
         }
       }
     },
@@ -4990,24 +5070,6 @@
       }
     },
     {
-      "appid": 1363080,
-      "name": "Manor Lords",
-      "discount": 35,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/header.jpg",
-      "url": "https://store.steampowered.com/app/1363080/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 97400,
-          "original": 149846,
-          "final_formatted": "974 ₽",
-          "original_formatted": "1498.46 ₽"
-        }
-      }
-    },
-    {
       "appid": 3556750,
       "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
       "discount": 35,
@@ -5026,38 +5088,20 @@
       }
     },
     {
-      "appid": 1737870,
-      "name": "REKA",
+      "appid": 1363080,
+      "name": "Manor Lords",
       "discount": 35,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737870/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1737870/header.jpg",
-      "url": "https://store.steampowered.com/app/1737870/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363080/header.jpg",
+      "url": "https://store.steampowered.com/app/1363080/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 46100,
-          "original": 70923,
-          "final_formatted": "461 ₽",
-          "original_formatted": "709.23 ₽"
-        }
-      }
-    },
-    {
-      "appid": 3419520,
-      "name": "Quarantine Zone: The Last Check",
-      "discount": 35,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419520/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419520/header.jpg",
-      "url": "https://store.steampowered.com/app/3419520/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 46100,
-          "original": 70923,
-          "final_formatted": "461 ₽",
-          "original_formatted": "709.23 ₽"
+          "final": 97400,
+          "original": 149846,
+          "final_formatted": "974 ₽",
+          "original_formatted": "1498.46 ₽"
         }
       }
     },
@@ -5163,9 +5207,10 @@
         "ru": {
           "currency": "RUB",
           "final": 70300,
-          "original": 104925,
+          "original": 105000,
           "final_formatted": "703 ₽",
-          "original_formatted": "1049.25 ₽"
+          "original_formatted": "1050 ₽",
+          "discount": 33
         }
       }
     },
@@ -5188,6 +5233,24 @@
       }
     },
     {
+      "appid": 376210,
+      "name": "The Isle",
+      "discount": 33,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376210/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376210/header.jpg",
+      "url": "https://store.steampowered.com/app/376210/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 47500,
+          "original": 70896,
+          "final_formatted": "475 ₽",
+          "original_formatted": "708.96 ₽"
+        }
+      }
+    },
+    {
       "appid": 4294490,
       "name": "KOTAMON: My Sis Found A Super-Rare Card In Her Cereal Box, So I Became A Garbage Man To Find The Entire Collection And Earn $1,000,000",
       "discount": 33,
@@ -5206,20 +5269,20 @@
       }
     },
     {
-      "appid": 376210,
-      "name": "The Isle",
+      "appid": 2378900,
+      "name": "The Coffin of Andy and Leyley",
       "discount": 33,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376210/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/376210/header.jpg",
-      "url": "https://store.steampowered.com/app/376210/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2378900/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2378900/header.jpg",
+      "url": "https://store.steampowered.com/app/2378900/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 47500,
-          "original": 70896,
-          "final_formatted": "475 ₽",
-          "original_formatted": "708.96 ₽"
+          "final": 30800,
+          "original": 45970,
+          "final_formatted": "308 ₽",
+          "original_formatted": "459.70 ₽"
         }
       }
     },
@@ -5296,6 +5359,32 @@
       }
     },
     {
+      "appid": 3156770,
+      "name": "Witchfire",
+      "discount": 30,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/header.jpg",
+      "url": "https://store.steampowered.com/app/3156770/",
+      "discount_expiration": null,
+      "prices": {
+        "us": {
+          "currency": "USD",
+          "final": 2799,
+          "original": 3999,
+          "final_formatted": "$27.99",
+          "original_formatted": "$39.99",
+          "discount": 30
+        },
+        "ru": {
+          "currency": "RUB",
+          "final": 118900,
+          "original": 169857,
+          "final_formatted": "1189 ₽",
+          "original_formatted": "1698.57 ₽"
+        }
+      }
+    },
+    {
       "appid": 526870,
       "name": "Satisfactory",
       "discount": 30,
@@ -5346,32 +5435,6 @@
           "original": 149857,
           "final_formatted": "1049 ₽",
           "original_formatted": "1498.57 ₽"
-        }
-      }
-    },
-    {
-      "appid": 3156770,
-      "name": "Witchfire",
-      "discount": 30,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/header.jpg",
-      "url": "https://store.steampowered.com/app/3156770/",
-      "discount_expiration": null,
-      "prices": {
-        "us": {
-          "currency": "USD",
-          "final": 2799,
-          "original": 3999,
-          "final_formatted": "$27.99",
-          "original_formatted": "$39.99",
-          "discount": 30
-        },
-        "ru": {
-          "currency": "RUB",
-          "final": 118900,
-          "original": 169857,
-          "final_formatted": "1189 ₽",
-          "original_formatted": "1698.57 ₽"
         }
       }
     },
@@ -5430,24 +5493,6 @@
       }
     },
     {
-      "appid": 1371980,
-      "name": "No Rest for the Wicked",
-      "discount": 30,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/header.jpg",
-      "url": "https://store.steampowered.com/app/1371980/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 119000,
-          "original": 170000,
-          "final_formatted": "1190 ₽",
-          "original_formatted": "1700 ₽"
-        }
-      }
-    },
-    {
       "appid": 2129530,
       "name": "REANIMAL",
       "discount": 30,
@@ -5466,38 +5511,20 @@
       }
     },
     {
-      "appid": 949230,
-      "name": "Cities: Skylines II",
+      "appid": 1371980,
+      "name": "No Rest for the Wicked",
       "discount": 30,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
-      "url": "https://store.steampowered.com/app/949230/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/header.jpg",
+      "url": "https://store.steampowered.com/app/1371980/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 213400,
-          "original": 304857,
-          "final_formatted": "2134 ₽",
-          "original_formatted": "3048.57 ₽"
-        }
-      }
-    },
-    {
-      "appid": 2927200,
-      "name": "Mount &amp; Blade II: Bannerlord - War Sails",
-      "discount": 30,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927200/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927200/header.jpg",
-      "url": "https://store.steampowered.com/app/2927200/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 111900,
-          "original": 159857,
-          "final_formatted": "1119 ₽",
-          "original_formatted": "1598.57 ₽"
+          "final": 119000,
+          "original": 170000,
+          "final_formatted": "1190 ₽",
+          "original_formatted": "1700 ₽"
         }
       }
     },
@@ -5524,6 +5551,42 @@
           "original": 499857,
           "final_formatted": "3499 ₽",
           "original_formatted": "4998.57 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2927200,
+      "name": "Mount &amp; Blade II: Bannerlord - War Sails",
+      "discount": 30,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927200/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2927200/header.jpg",
+      "url": "https://store.steampowered.com/app/2927200/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 111900,
+          "original": 159857,
+          "final_formatted": "1119 ₽",
+          "original_formatted": "1598.57 ₽"
+        }
+      }
+    },
+    {
+      "appid": 949230,
+      "name": "Cities: Skylines II",
+      "discount": 30,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/header.jpg",
+      "url": "https://store.steampowered.com/app/949230/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 213400,
+          "original": 304857,
+          "final_formatted": "2134 ₽",
+          "original_formatted": "3048.57 ₽"
         }
       }
     },
@@ -5564,24 +5627,6 @@
       }
     },
     {
-      "appid": 3216520,
-      "name": "Sandcastle",
-      "discount": 30,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/header.jpg",
-      "url": "https://store.steampowered.com/app/3216520/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 31100,
-          "original": 44429,
-          "final_formatted": "311 ₽",
-          "original_formatted": "444.29 ₽"
-        }
-      }
-    },
-    {
       "appid": 3840050,
       "name": "Cult of the Lamb: Woolhaven",
       "discount": 30,
@@ -5618,6 +5663,24 @@
       }
     },
     {
+      "appid": 3216520,
+      "name": "Sandcastle",
+      "discount": 30,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/header.jpg",
+      "url": "https://store.steampowered.com/app/3216520/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 31100,
+          "original": 44429,
+          "final_formatted": "311 ₽",
+          "original_formatted": "444.29 ₽"
+        }
+      }
+    },
+    {
       "appid": 1374490,
       "name": "RuneScape: Dragonwilds",
       "discount": 30,
@@ -5650,24 +5713,6 @@
           "original": 19857,
           "final_formatted": "139 ₽",
           "original_formatted": "198.57 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1150690,
-      "name": "OMORI",
-      "discount": 30,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150690/header.jpg",
-      "url": "https://store.steampowered.com/app/1150690/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 30400,
-          "original": 43429,
-          "final_formatted": "304 ₽",
-          "original_formatted": "434.29 ₽"
         }
       }
     },
@@ -5714,6 +5759,24 @@
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105440/header.jpg",
       "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105440/header.jpg",
       "url": "https://store.steampowered.com/app/3105440/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 109400,
+          "original": 149863,
+          "final_formatted": "1094 ₽",
+          "original_formatted": "1498.63 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2432860,
+      "name": "MENACE",
+      "discount": 27,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432860/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2432860/header.jpg",
+      "url": "https://store.steampowered.com/app/2432860/",
       "discount_expiration": null,
       "prices": {
         "ru": {
@@ -5823,6 +5886,24 @@
       }
     },
     {
+      "appid": 1604270,
+      "name": "Broken Arrow",
+      "discount": 25,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604270/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604270/header.jpg",
+      "url": "https://store.steampowered.com/app/1604270/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 150000,
+          "original": 200000,
+          "final_formatted": "1500 ₽",
+          "original_formatted": "2000 ₽"
+        }
+      }
+    },
+    {
       "appid": 4570720,
       "name": "DragonSword : Awakening",
       "discount": 25,
@@ -5859,20 +5940,20 @@
       }
     },
     {
-      "appid": 1604270,
-      "name": "Broken Arrow",
+      "appid": 1551980,
+      "name": "Clive Barker's Hellraiser: Revival",
       "discount": 25,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604270/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1604270/header.jpg",
-      "url": "https://store.steampowered.com/app/1604270/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/header.jpg",
+      "url": "https://store.steampowered.com/app/1551980/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 150000,
-          "original": 200000,
-          "final_formatted": "1500 ₽",
-          "original_formatted": "2000 ₽"
+          "final": 179900,
+          "original": 239867,
+          "final_formatted": "1799 ₽",
+          "original_formatted": "2398.67 ₽"
         }
       }
     },
@@ -5891,6 +5972,42 @@
           "original": 39867,
           "final_formatted": "299 ₽",
           "original_formatted": "398.67 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1229490,
+      "name": "ULTRAKILL",
+      "discount": 25,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg",
+      "url": "https://store.steampowered.com/app/1229490/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 58500,
+          "original": 78000,
+          "final_formatted": "585 ₽",
+          "original_formatted": "780 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1478500,
+      "name": "Big Walk",
+      "discount": 25,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/header.jpg",
+      "url": "https://store.steampowered.com/app/1478500/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 63600,
+          "original": 84800,
+          "final_formatted": "636 ₽",
+          "original_formatted": "848 ₽"
         }
       }
     },
@@ -5931,60 +6048,6 @@
       }
     },
     {
-      "appid": 1478500,
-      "name": "Big Walk",
-      "discount": 25,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/header.jpg",
-      "url": "https://store.steampowered.com/app/1478500/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 63600,
-          "original": 84800,
-          "final_formatted": "636 ₽",
-          "original_formatted": "848 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1551980,
-      "name": "Clive Barker's Hellraiser: Revival",
-      "discount": 25,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/header.jpg",
-      "url": "https://store.steampowered.com/app/1551980/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 179900,
-          "original": 239867,
-          "final_formatted": "1799 ₽",
-          "original_formatted": "2398.67 ₽"
-        }
-      }
-    },
-    {
-      "appid": 1229490,
-      "name": "ULTRAKILL",
-      "discount": 25,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg",
-      "url": "https://store.steampowered.com/app/1229490/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 58500,
-          "original": 78000,
-          "final_formatted": "585 ₽",
-          "original_formatted": "780 ₽"
-        }
-      }
-    },
-    {
       "appid": 1783560,
       "name": "The Last Caretaker",
       "discount": 25,
@@ -6021,24 +6084,6 @@
       }
     },
     {
-      "appid": 2950790,
-      "name": "IRON NEST: Heavy Turret Simulator",
-      "discount": 25,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/header.jpg",
-      "url": "https://store.steampowered.com/app/2950790/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 44900,
-          "original": 59867,
-          "final_formatted": "449 ₽",
-          "original_formatted": "598.67 ₽"
-        }
-      }
-    },
-    {
       "appid": 5458210,
       "name": "How They Built the Pyramids",
       "discount": 25,
@@ -6057,24 +6102,6 @@
       }
     },
     {
-      "appid": 1794680,
-      "name": "Vampire Survivors",
-      "discount": 25,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
-      "url": "https://store.steampowered.com/app/1794680/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 15000,
-          "original": 20000,
-          "final_formatted": "150 ₽",
-          "original_formatted": "200 ₽"
-        }
-      }
-    },
-    {
       "appid": 3816030,
       "name": "DayZ Badlands",
       "discount": 25,
@@ -6089,6 +6116,24 @@
           "original": 148933,
           "final_formatted": "1117 ₽",
           "original_formatted": "1489.33 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2950790,
+      "name": "IRON NEST: Heavy Turret Simulator",
+      "discount": 25,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/header.jpg",
+      "url": "https://store.steampowered.com/app/2950790/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 44900,
+          "original": 59867,
+          "final_formatted": "449 ₽",
+          "original_formatted": "598.67 ₽"
         }
       }
     },
@@ -6129,6 +6174,24 @@
       }
     },
     {
+      "appid": 1794680,
+      "name": "Vampire Survivors",
+      "discount": 25,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/header.jpg",
+      "url": "https://store.steampowered.com/app/1794680/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 15000,
+          "original": 20000,
+          "final_formatted": "150 ₽",
+          "original_formatted": "200 ₽"
+        }
+      }
+    },
+    {
       "appid": 3321460,
       "name": "Crimson Desert Enhanced",
       "discount": 20,
@@ -6158,10 +6221,27 @@
         "ru": {
           "currency": "RUB",
           "final": 127900,
-          "original": 159900,
+          "original": 159875,
           "final_formatted": "1279 ₽",
-          "original_formatted": "1599 ₽",
-          "discount": 20
+          "original_formatted": "1598.75 ₽"
+        }
+      }
+    },
+    {
+      "appid": 284160,
+      "name": "BeamNG.drive",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/header.jpg",
+      "url": "https://store.steampowered.com/app/284160/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 70400,
+          "original": 88000,
+          "final_formatted": "704 ₽",
+          "original_formatted": "880 ₽"
         }
       }
     },
@@ -6184,20 +6264,20 @@
       }
     },
     {
-      "appid": 284160,
-      "name": "BeamNG.drive",
+      "appid": 431960,
+      "name": "Wallpaper Engine",
       "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/header.jpg",
-      "url": "https://store.steampowered.com/app/284160/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg",
+      "url": "https://store.steampowered.com/app/431960/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 70400,
-          "original": 88000,
-          "final_formatted": "704 ₽",
-          "original_formatted": "880 ₽"
+          "final": 26300,
+          "original": 32875,
+          "final_formatted": "263 ₽",
+          "original_formatted": "328.75 ₽"
         }
       }
     },
@@ -6228,24 +6308,6 @@
       }
     },
     {
-      "appid": 431960,
-      "name": "Wallpaper Engine",
-      "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg",
-      "url": "https://store.steampowered.com/app/431960/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 26300,
-          "original": 32875,
-          "final_formatted": "263 ₽",
-          "original_formatted": "328.75 ₽"
-        }
-      }
-    },
-    {
       "appid": 3629430,
       "name": "DREADMOOR",
       "discount": 20,
@@ -6272,14 +6334,6 @@
       "url": "https://store.steampowered.com/app/5335510/",
       "discount_expiration": null,
       "prices": {
-        "us": {
-          "currency": "USD",
-          "final": 719,
-          "original": 899,
-          "final_formatted": "$7.19",
-          "original_formatted": "$8.99",
-          "discount": 20
-        },
         "ru": {
           "currency": "RUB",
           "final": 33600,
@@ -6290,20 +6344,20 @@
       }
     },
     {
-      "appid": 3751260,
-      "name": "The Blood of Dawnwalker",
+      "appid": 2868840,
+      "name": "Slay the Spire 2",
       "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
-      "url": "https://store.steampowered.com/app/3751260/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg",
+      "url": "https://store.steampowered.com/app/2868840/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 399900,
-          "original": 499875,
-          "final_formatted": "3999 ₽",
-          "original_formatted": "4998.75 ₽"
+          "final": 87900,
+          "original": 109875,
+          "final_formatted": "879 ₽",
+          "original_formatted": "1098.75 ₽"
         }
       }
     },
@@ -6326,20 +6380,20 @@
       }
     },
     {
-      "appid": 2868840,
-      "name": "Slay the Spire 2",
+      "appid": 3751260,
+      "name": "The Blood of Dawnwalker",
       "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/header.jpg",
-      "url": "https://store.steampowered.com/app/2868840/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/header.jpg",
+      "url": "https://store.steampowered.com/app/3751260/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 87900,
-          "original": 109875,
-          "final_formatted": "879 ₽",
-          "original_formatted": "1098.75 ₽"
+          "final": 399900,
+          "original": 499875,
+          "final_formatted": "3999 ₽",
+          "original_formatted": "4998.75 ₽"
         }
       }
     },
@@ -6380,20 +6434,20 @@
       }
     },
     {
-      "appid": 2929250,
-      "name": "over the hill",
+      "appid": 4576490,
+      "name": "Casualties: Unknown",
       "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg",
-      "url": "https://store.steampowered.com/app/2929250/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/header.jpg",
+      "url": "https://store.steampowered.com/app/4576490/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 84000,
-          "original": 105000,
-          "final_formatted": "840 ₽",
-          "original_formatted": "1050 ₽"
+          "final": 63900,
+          "original": 79875,
+          "final_formatted": "639 ₽",
+          "original_formatted": "798.75 ₽"
         }
       }
     },
@@ -6416,20 +6470,20 @@
       }
     },
     {
-      "appid": 4576490,
-      "name": "Casualties: Unknown",
+      "appid": 2929250,
+      "name": "over the hill",
       "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4576490/header.jpg",
-      "url": "https://store.steampowered.com/app/4576490/",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg",
+      "url": "https://store.steampowered.com/app/2929250/",
       "discount_expiration": null,
       "prices": {
         "ru": {
           "currency": "RUB",
-          "final": 63900,
-          "original": 79875,
-          "final_formatted": "639 ₽",
-          "original_formatted": "798.75 ₽"
+          "final": 84000,
+          "original": 105000,
+          "final_formatted": "840 ₽",
+          "original_formatted": "1050 ₽"
         }
       }
     },
@@ -6506,24 +6560,6 @@
       }
     },
     {
-      "appid": 4358690,
-      "name": "Graveyard Keeper 2",
-      "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/header.jpg",
-      "url": "https://store.steampowered.com/app/4358690/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 79900,
-          "original": 99875,
-          "final_formatted": "799 ₽",
-          "original_formatted": "998.75 ₽"
-        }
-      }
-    },
-    {
       "appid": 3195790,
       "name": "White Knuckle",
       "discount": 20,
@@ -6538,42 +6574,6 @@
           "original": 74500,
           "final_formatted": "596 ₽",
           "original_formatted": "745 ₽"
-        }
-      }
-    },
-    {
-      "appid": 4312190,
-      "name": "CRACK",
-      "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/header.jpg",
-      "url": "https://store.steampowered.com/app/4312190/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 28700,
-          "original": 35875,
-          "final_formatted": "287 ₽",
-          "original_formatted": "358.75 ₽"
-        }
-      }
-    },
-    {
-      "appid": 4225980,
-      "name": "Trails in the Sky 2nd Chapter",
-      "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/header.jpg",
-      "url": "https://store.steampowered.com/app/4225980/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 192000,
-          "original": 240000,
-          "final_formatted": "1920 ₽",
-          "original_formatted": "2400 ₽"
         }
       }
     },
@@ -6596,6 +6596,60 @@
       }
     },
     {
+      "appid": 4358690,
+      "name": "Graveyard Keeper 2",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4358690/header.jpg",
+      "url": "https://store.steampowered.com/app/4358690/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 79900,
+          "original": 99875,
+          "final_formatted": "799 ₽",
+          "original_formatted": "998.75 ₽"
+        }
+      }
+    },
+    {
+      "appid": 4225980,
+      "name": "Trails in the Sky 2nd Chapter",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/header.jpg",
+      "url": "https://store.steampowered.com/app/4225980/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 192000,
+          "original": 240000,
+          "final_formatted": "1920 ₽",
+          "original_formatted": "2400 ₽"
+        }
+      }
+    },
+    {
+      "appid": 4312190,
+      "name": "CRACK",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312190/header.jpg",
+      "url": "https://store.steampowered.com/app/4312190/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 28700,
+          "original": 35875,
+          "final_formatted": "287 ₽",
+          "original_formatted": "358.75 ₽"
+        }
+      }
+    },
+    {
       "appid": 3404260,
       "name": "Dead as Disco",
       "discount": 20,
@@ -6610,24 +6664,6 @@
           "original": 105000,
           "final_formatted": "840 ₽",
           "original_formatted": "1050 ₽"
-        }
-      }
-    },
-    {
-      "appid": 2863680,
-      "name": "ZERO PARADES: Director's Cut",
-      "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863680/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863680/header.jpg",
-      "url": "https://store.steampowered.com/app/2863680/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 119900,
-          "original": 149875,
-          "final_formatted": "1199 ₽",
-          "original_formatted": "1498.75 ₽"
         }
       }
     },
@@ -6668,42 +6704,6 @@
       }
     },
     {
-      "appid": 4954910,
-      "name": "Scam With Your Friends",
-      "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/header.jpg",
-      "url": "https://store.steampowered.com/app/4954910/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 37200,
-          "original": 46500,
-          "final_formatted": "372 ₽",
-          "original_formatted": "465 ₽"
-        }
-      }
-    },
-    {
-      "appid": 2379780,
-      "name": "Balatro",
-      "discount": 20,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg",
-      "url": "https://store.steampowered.com/app/2379780/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 48800,
-          "original": 61000,
-          "final_formatted": "488 ₽",
-          "original_formatted": "610 ₽"
-        }
-      }
-    },
-    {
       "appid": 2527500,
       "name": "MiSide",
       "discount": 20,
@@ -6718,6 +6718,96 @@
           "original": 55000,
           "final_formatted": "440 ₽",
           "original_formatted": "550 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2863680,
+      "name": "ZERO PARADES: Director's Cut",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863680/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2863680/header.jpg",
+      "url": "https://store.steampowered.com/app/2863680/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 119900,
+          "original": 149875,
+          "final_formatted": "1199 ₽",
+          "original_formatted": "1498.75 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1592190,
+      "name": "BONELAB",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1592190/header.jpg",
+      "url": "https://store.steampowered.com/app/1592190/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 104000,
+          "original": 130000,
+          "final_formatted": "1040 ₽",
+          "original_formatted": "1300 ₽"
+        }
+      }
+    },
+    {
+      "appid": 3115160,
+      "name": "Warhammer 40,000: Boltgun 2",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115160/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115160/header.jpg",
+      "url": "https://store.steampowered.com/app/3115160/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 84000,
+          "original": 105000,
+          "final_formatted": "840 ₽",
+          "original_formatted": "1050 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1149640,
+      "name": "RimWorld - Royalty",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149640/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149640/header.jpg",
+      "url": "https://store.steampowered.com/app/1149640/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 60000,
+          "original": 75000,
+          "final_formatted": "600 ₽",
+          "original_formatted": "750 ₽"
+        }
+      }
+    },
+    {
+      "appid": 4954910,
+      "name": "Scam With Your Friends",
+      "discount": 20,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/header.jpg",
+      "url": "https://store.steampowered.com/app/4954910/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 37200,
+          "original": 46500,
+          "final_formatted": "372 ₽",
+          "original_formatted": "465 ₽"
         }
       }
     },
@@ -6758,24 +6848,6 @@
       }
     },
     {
-      "appid": 3399660,
-      "name": "Ant Mill Inc",
-      "discount": 15,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/header.jpg",
-      "url": "https://store.steampowered.com/app/3399660/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 37800,
-          "original": 44471,
-          "final_formatted": "378 ₽",
-          "original_formatted": "444.71 ₽"
-        }
-      }
-    },
-    {
       "appid": 2380740,
       "name": "RimWorld - Anomaly",
       "discount": 15,
@@ -6790,6 +6862,42 @@
           "original": 90000,
           "final_formatted": "765 ₽",
           "original_formatted": "900 ₽"
+        }
+      }
+    },
+    {
+      "appid": 1826420,
+      "name": "CarX Drift Racing Online 2",
+      "discount": 15,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1826420/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1826420/header.jpg",
+      "url": "https://store.steampowered.com/app/1826420/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 74800,
+          "original": 88000,
+          "final_formatted": "748 ₽",
+          "original_formatted": "880 ₽"
+        }
+      }
+    },
+    {
+      "appid": 3399660,
+      "name": "Ant Mill Inc",
+      "discount": 15,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/header.jpg",
+      "url": "https://store.steampowered.com/app/3399660/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 37800,
+          "original": 44471,
+          "final_formatted": "378 ₽",
+          "original_formatted": "444.71 ₽"
         }
       }
     },
@@ -6902,24 +7010,6 @@
       }
     },
     {
-      "appid": 2780810,
-      "name": "Euro Truck Simulator 2 - Nordic Horizons",
-      "discount": 10,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780810/header.jpg",
-      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780810/header.jpg",
-      "url": "https://store.steampowered.com/app/2780810/",
-      "discount_expiration": null,
-      "prices": {
-        "ru": {
-          "currency": "RUB",
-          "final": 100500,
-          "original": 111667,
-          "final_formatted": "1005 ₽",
-          "original_formatted": "1116.67 ₽"
-        }
-      }
-    },
-    {
       "appid": 3022790,
       "name": "RimWorld - Odyssey",
       "discount": 10,
@@ -6952,6 +7042,24 @@
           "original": 245000,
           "final_formatted": "2205 ₽",
           "original_formatted": "2450 ₽"
+        }
+      }
+    },
+    {
+      "appid": 2780810,
+      "name": "Euro Truck Simulator 2 - Nordic Horizons",
+      "discount": 10,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780810/header.jpg",
+      "capsule": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2780810/header.jpg",
+      "url": "https://store.steampowered.com/app/2780810/",
+      "discount_expiration": null,
+      "prices": {
+        "ru": {
+          "currency": "RUB",
+          "final": 100500,
+          "original": 111667,
+          "final_formatted": "1005 ₽",
+          "original_formatted": "1116.67 ₽"
         }
       }
     },
